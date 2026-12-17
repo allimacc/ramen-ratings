@@ -1,0 +1,4 @@
+.venv/
+/data/big_list_raw.xlsx
+.DS_Store
+.ipynb_checkpoints/
